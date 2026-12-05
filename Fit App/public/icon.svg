@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Fitness planner">
+  <rect width="512" height="512" rx="96" fill="#2e6a4f"/>
+  <path d="M196 170a60 60 0 0 1 120 0" fill="none" stroke="#eef2ef" stroke-width="34" stroke-linecap="round"/>
+  <path d="M150 230h212l-22 160a40 40 0 0 1-40 34H212a40 40 0 0 1-40-34z" fill="#eef2ef"/>
+  <rect x="200" y="290" width="112" height="22" rx="11" fill="#edb92e"/>
+</svg>
